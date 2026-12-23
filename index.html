@@ -6,12 +6,7 @@
     <meta name="theme-color" content="#e9f8ff" />
     <meta name="description" content="Đấu trường AI - học sinh lớp 2 dự đoán và kiểm tra kết quả phân loại hình ảnh động vật." />
     <title>Đấu trường AI – AI Buddy</title>
-    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-    <link rel="preconnect" href="https://tfhub.dev" crossorigin />
-    <link rel="preconnect" href="https://storage.googleapis.com" crossorigin />
     <link rel="stylesheet" href="/src/style.css" />
-    <script defer src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
-    <script defer src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.1/dist/mobilenet.min.js"></script>
     <script type="module" src="/src/main.js"></script>
   </head>
   <body>
@@ -21,12 +16,6 @@
           <span class="brand-bot">🤖</span>
           <span><b>ĐẤU TRƯỜNG AI</b><small>AI BUDDY • NÔNG TRẠI KHÁM PHÁ</small></span>
         </a>
-        <nav class="main-nav" aria-label="Chức năng chính">
-          <button class="nav-tab active" data-view="classifier">Máy nhận diện</button>
-          <button class="nav-tab" data-view="game">Đấu trường AI</button>
-          <button class="nav-tab" data-view="guide">Hướng dẫn</button>
-        </nav>
-        <div class="model-pill" id="modelPill"><span class="status-dot"></span><span id="modelStatus">Đang tải AI...</span></div>
       </header>
       <main id="viewRoot" class="view-root"></main>
       <footer class="footer-note">AI Buddy nhắc nhỏ: Máy có thể nhầm — chúng mình hãy luôn quan sát và kiểm tra nhé!</footer>
