@@ -3,9 +3,9 @@ import { pickRandomChallenges } from './data.js';
 const root = document.getElementById('viewRoot');
 const modalRoot = document.getElementById('modalRoot');
 
-let game = freshGame();
 let timerInterval = null;
 let audioCtx = null;
+let game = freshGame();
 
 function freshGame(keepName = '') {
   stopTimer();
